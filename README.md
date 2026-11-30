@@ -108,11 +108,11 @@ npm install
 Crear el archivo `.env` y configurar las variables de conexión a MySQL:
 
 ```env
-DB_HOST=localhost
-DB_USER=root
+DB_HOST=********
+DB_USER=*******
 DB_PASSWORD=*******
-DB_NAME=bd_muebles
-PORT=3004
+DB_NAME=********
+PORT=******
 JWT_SECRET=********
 ```
 
@@ -160,13 +160,3 @@ npm start -o
 
 ---
 
-## Seguridad
-
-El sistema contempla mecanismos de autenticación y control de acceso mediante middleware.
-
-Se recomienda:
-
-- No publicar el archivo `.env`.
-- No compartir credenciales de la base de datos.
-- Utilizar variables de entorno para las configuraciones sensibles.
-- Mantener las dependencias actualizadas.
